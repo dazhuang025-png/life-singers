@@ -25,7 +25,7 @@
 
 ## ⚠️ 图片二进制未入仓
 
-本仓库经 snapshot 推送，只支持 UTF-8 文本，以下 25 张 jpg（封面/照片）**没有进仓库**。部署成品以 Vercel 生产为准；只拉本仓库重建会缺图，图片需另行同步（从生产站或本地 `site/` 目录拷贝）。
+本仓库经 snapshot 推送，只支持 UTF-8 文本，以下 26 张 jpg（封面/照片）**没有进仓库**。部署成品以 Vercel 生产为准；只拉本仓库重建会缺图，图片需另行同步（从生产站或本地 `site/` 目录拷贝）。
 
 - `site/arleta/assets/12plus1-hatzidaki.jpg`
 - `site/arleta/assets/arleta-no2.jpg`
@@ -52,6 +52,7 @@
 - `site/assets/eleni-eternity.jpg`
 - `site/assets/joan-diamonds-rust.jpg`
 - `site/assets/starry-night-rhone.jpg`
+- `site/assets/starry-night.jpg`（梵高《星空》1889，公有领域，纪念页 Vincent 面板与点星背景）
 
 ## 木木与木芽协作规矩
 
