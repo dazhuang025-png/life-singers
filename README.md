@@ -29,7 +29,7 @@
 
 已补齐 8 张（线上生产站原图，base64 还原后与线上逐字节一致）：
 
-- `site/assets/don-mclean-1976.jpg.b64`、`don-mclean-2012.jpg.b64`、`eleni-eternity.jpg.b64`、`joan-diamonds-rust.jpg.b64`、`starry-night-rhone.jpg.b64`、`starry-night.jpg.b64`
+- `site/assets/don-mclean-1971.jpg.b64`（纪念页 Hero，约1971年彩色舞台照，kpa/United Archives via Getty Images）、`don-mclean-1976.jpg.b64`、`don-mclean-2012.jpg.b64`、`eleni-eternity.jpg.b64`、`joan-diamonds-rust.jpg.b64`、`starry-night-rhone.jpg.b64`、`starry-night.jpg.b64`
 - `site/arleta/assets/arleta-portrait.jpg.b64`、`tsai-giasemiou.jpg.b64`
 
 仍缺 18 张阿勒塔专辑封面：它们不在生产站上（生产阿勒塔只有《茉莉花茶》逐曲页），只在木木本地，木芽这边没有原件。木木下次动工时请同样以 `.jpg.b64` 形式补入 `site/arleta/assets/`：
