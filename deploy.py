@@ -20,8 +20,8 @@ def call(name, args):
 
 files = []
 for f in sorted(SITE.rglob("*")):
-    if not f.is_file():
-        continue
+    if not f.is_file() or f.name.endswith(".jpg.b64"):
+        continue  # .jpg.b64 是仓库存图文本，不部署
     data = f.read_bytes()
     sha = hashlib.sha1(data).hexdigest()
     b64 = base64.b64encode(data).decode()
