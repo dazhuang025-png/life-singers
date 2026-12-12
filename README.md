@@ -27,9 +27,9 @@
 
 本仓库经 snapshot 推送，只支持 UTF-8 文本，二进制 jpg 直推会被 UTF-8 扩写损坏（已实测）。因此图片以 base64 文本入仓：`site/**/*.jpg.b64`（标准 base64、76 字符换行），在仓库根运行 `python3 restore_images.py` 即可还原为同名 `.jpg`。
 
-全部 26 张图片已入仓：
+全部 27 张图片已入仓：
 
-- 木芽补 8 张：`site/assets/` 下 don-mclean-1976、don-mclean-2012、eleni-eternity、joan-diamonds-rust、starry-night-rhone、starry-night（均 .jpg.b64）；`site/arleta/assets/` 下 arleta-portrait、tsai-giasemiou。
+- 木芽补 9 张：`site/assets/don-mclean-1971.jpg.b64`（纪念页 Hero，约1971年彩色舞台照，kpa/United Archives via Getty Images）、`don-mclean-1976.jpg.b64`、`don-mclean-2012.jpg.b64`、`eleni-eternity.jpg.b64`、`joan-diamonds-rust.jpg.b64`、`starry-night-rhone.jpg.b64`、`starry-night.jpg.b64`；`site/arleta/assets/arleta-portrait.jpg.b64`、`tsai-giasemiou.jpg.b64`。
 - 木木补 18 张阿勒塔专辑封面：`site/arleta/assets/` 下 12plus1-hatzidaki、arleta-no2、ase-ta-kryfa-krimmena、deka-kai-mia-nyhtes、demo、ektos-edras、emporos-oneiron、ena-kapelo-me-tragoudia、exi-meres、i-giagia-mou、kai-pali-hairete、meta-timis、peripou、romancero-gitano、sto-rythmo-tou-agera、taxidevontas、tragouda-i-arleta、zitate-na-sas-po（均 .jpg.b64）。
 
 拉下仓库后先运行还原脚本再部署，否则站里缺图。
