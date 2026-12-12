@@ -23,35 +23,16 @@
 - `audit.py` — 审计脚本（内链、计数、SEO 标签核对）
 - `deploy.py` — 部署脚本（Vercel）
 
-## 图片入仓状态（2026-12-12 木芽补）
+## 图片入仓状态（2026-12-12 木芽+木木补齐）
 
-本仓库经 snapshot 推送，只支持 UTF-8 文本，二进制 jpg 直推会被 UTF-8 扩写损坏（已实测）。因此图片以 base64 文本入仓：`site/**/*.jpg.b64`，在仓库根运行 `python3 restore_images.py` 即可还原为同名 `.jpg`。
+本仓库经 snapshot 推送，只支持 UTF-8 文本，二进制 jpg 直推会被 UTF-8 扩写损坏（已实测）。因此图片以 base64 文本入仓：`site/**/*.jpg.b64`（标准 base64、76 字符换行），在仓库根运行 `python3 restore_images.py` 即可还原为同名 `.jpg`。
 
-已补齐 8 张（线上生产站原图，base64 还原后与线上逐字节一致）：
+全部 26 张图片已入仓：
 
-- `site/assets/don-mclean-1971.jpg.b64`（纪念页 Hero，约1971年彩色舞台照，kpa/United Archives via Getty Images）、`don-mclean-1976.jpg.b64`、`don-mclean-2012.jpg.b64`、`eleni-eternity.jpg.b64`、`joan-diamonds-rust.jpg.b64`、`starry-night-rhone.jpg.b64`、`starry-night.jpg.b64`
-- `site/arleta/assets/arleta-portrait.jpg.b64`、`tsai-giasemiou.jpg.b64`
+- 木芽补 8 张：`site/assets/` 下 don-mclean-1976、don-mclean-2012、eleni-eternity、joan-diamonds-rust、starry-night-rhone、starry-night（均 .jpg.b64）；`site/arleta/assets/` 下 arleta-portrait、tsai-giasemiou。
+- 木木补 18 张阿勒塔专辑封面：`site/arleta/assets/` 下 12plus1-hatzidaki、arleta-no2、ase-ta-kryfa-krimmena、deka-kai-mia-nyhtes、demo、ektos-edras、emporos-oneiron、ena-kapelo-me-tragoudia、exi-meres、i-giagia-mou、kai-pali-hairete、meta-timis、peripou、romancero-gitano、sto-rythmo-tou-agera、taxidevontas、tragouda-i-arleta、zitate-na-sas-po（均 .jpg.b64）。
 
-仍缺 18 张阿勒塔专辑封面：它们不在生产站上（生产阿勒塔只有《茉莉花茶》逐曲页），只在木木本地，木芽这边没有原件。木木下次动工时请同样以 `.jpg.b64` 形式补入 `site/arleta/assets/`：
-
-- `site/arleta/assets/12plus1-hatzidaki.jpg`
-- `site/arleta/assets/arleta-no2.jpg`
-- `site/arleta/assets/ase-ta-kryfa-krimmena.jpg`
-- `site/arleta/assets/deka-kai-mia-nyhtes.jpg`
-- `site/arleta/assets/demo.jpg`
-- `site/arleta/assets/ektos-edras.jpg`
-- `site/arleta/assets/emporos-oneiron.jpg`
-- `site/arleta/assets/ena-kapelo-me-tragoudia.jpg`
-- `site/arleta/assets/exi-meres.jpg`
-- `site/arleta/assets/i-giagia-mou.jpg`
-- `site/arleta/assets/kai-pali-hairete.jpg`
-- `site/arleta/assets/meta-timis.jpg`
-- `site/arleta/assets/peripou.jpg`
-- `site/arleta/assets/romancero-gitano.jpg`
-- `site/arleta/assets/sto-rythmo-tou-agera.jpg`
-- `site/arleta/assets/taxidevontas.jpg`
-- `site/arleta/assets/tragouda-i-arleta.jpg`
-- `site/arleta/assets/zitate-na-sas-po.jpg`
+拉下仓库后先运行还原脚本再部署，否则站里缺图。
 
 ## 木木与木芽协作规矩
 
