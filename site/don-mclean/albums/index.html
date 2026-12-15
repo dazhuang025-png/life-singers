@@ -51,6 +51,8 @@ h2{color:#f2ecdc;font-size:28px}
 .track .blank{color:#8b94b5;font-style:italic}
 .keyline{border-left:3px solid #c79a5b;padding:2px 0 2px 14px;margin:10px 0;color:#f7e3a1}
 .keyline small{display:block;color:#b9b29c;font-size:13.5px}
+.fullzh{background:#101a33;border:1px solid #2b3a63;border-radius:8px;padding:14px 18px;margin:10px 0;white-space:pre-line;color:#e6dfca;font-size:15.5px}
+.fullzh b{color:#f4d98a}
 .must li{margin-bottom:14px}
 .must .song{background:#16203c;border:1px solid #2b3a63;border-top:4px solid #c79a5b;border-radius:10px;padding:22px 26px}
 .must h3{margin:0;color:#fff8e7;font-size:21px}
@@ -71,7 +73,7 @@ footer{background:#0b1120;border-top:1px solid #26345c;color:#98a2c0}
 <p class="kicker">生命的歌者 · 唐·麦克林档案</p>
 <h1>完整档案</h1>
 <p class="sub">Don McLean · 1945–2026</p>
-<p class="lede">40张专辑、624首曲目条目，从1970年《Tapestry》到2024年《American Boys》。逐曲中文大意与关键句，查不到可靠资料的歌老实留白。先从主打专辑《American Pie》和必听20首听起。</p>
+<p class="lede">40张专辑、624首曲目条目，从1970年《Tapestry》到2024年《American Boys》。逐曲中文大意与关键句，已经过了版权保护期的33首老歌有完整中文翻译。先从主打专辑《American Pie》和必听20首听起。</p>
 <p style="margin-top:22px"><a href="/don-mclean/">← 回到纪念特辑</a> · <a href="/">生命的歌者首页</a></p>
 </div></header>
 <main><div class="wrap">
@@ -103,7 +105,7 @@ footer{background:#0b1120;border-top:1px solid #26345c;color:#98a2c0}
 <div class="grid" id="grid"></div>
 </section>
 
-<p class="sources">说明：唱片目录据 Wikipedia discography、Discogs、AllMusic 等公开资料交叉核对。维基页眉称22张录音室专辑，表内实际可核21张（《American Boys》宣传称“第22张”，口径不一），本档案按可核条目收40张（录音室21、现场4、精选14、稀有录音集1）。《Classic Collection》（2002）完整曲目单无可靠来源，留空待补。封面缩略图来自 Wikipedia 等公开来源并在专辑页注明，拿不到的用排版占位。本站为非盈利歌迷档案，与歌者本人及其唱片公司无关；受版权保护的歌词不整首刊登、不整首翻译，只做中文大意与一句关键句，并链接正规原文页面。</p>
+<p class="sources">说明：唱片目录据 Wikipedia discography、Discogs、AllMusic 等公开资料交叉核对。维基页眉称22张录音室专辑，表内实际可核21张（《American Boys》宣传称“第22张”，口径不一），本档案按可核条目收40张（录音室21、现场4、精选14、稀有录音集1）。《Classic Collection》（2002）完整曲目单无可靠来源，留空待补。封面缩略图来自 Wikipedia、Qobuz 等公开来源并在专辑页注明，5张暂无可靠图源，用排版占位。本站为非盈利歌迷档案，与歌者本人及其唱片公司无关；受版权保护的歌词不整首刊登、不整首翻译，只做中文大意与一句关键句，并链接正规原文页面（552条有链接，找不到可靠原文页的如实说明）；已经过了保护期的传统民歌、颂歌与老歌33首，附完整中文翻译并注明依据。</p>
 </div></main>
 <footer><div class="wrap">
 <div>站长：柏拉那 · 生命的歌者中文音乐档案</div>
@@ -113,6 +115,13 @@ footer{background:#0b1120;border-top:1px solid #26345c;color:#98a2c0}
 <script src="/don-mclean/data-2.js"></script>
 <script src="/don-mclean/data-3.js"></script>
 <script src="/don-mclean/data-4.js"></script>
+<script src="/don-mclean/data-5.js"></script>
+<script src="/don-mclean/data-6.js"></script>
+<script src="/don-mclean/data-7.js"></script>
+<script src="/don-mclean/data-8.js"></script>
+<script src="/don-mclean/data-9.js"></script>
+<script src="/don-mclean/data-10.js"></script>
+<script src="/don-mclean/data-11.js"></script>
 <script>
 var D=window.DON_DATA, TYPE={studio:'录音室',live:'现场',compilation:'精选',rarities:'稀有录音集'};
 function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -121,13 +130,12 @@ function trackHTML(t){
   if(t.duration)h+='<span class="dur">'+esc(t.duration)+'</span>';
   h+='</h4>';
   if(t.zh)h+='<p class="zh">'+esc(t.zh)+'</p>';
-  if(t.summary_zh){
-    if(t.summary_zh.indexOf('留白待补')>-1)h+='<p class="blank">暂缺可靠资料，留白待补。</p>';
-    else h+='<p>'+esc(t.summary_zh)+'</p>';
-  }
-  if(t.cover_song)h+='<p class="zh">翻唱/来源：'+esc(t.cover_song)+'</p>';
+  if(t.summary_zh)h+='<p>'+esc(t.summary_zh)+'</p>';
+  if(t.cover_song)h+='<p class="zh">词曲/来源：'+esc(t.cover_song)+'</p>';
   if(t.keyline_en)h+='<div class="keyline">“'+esc(t.keyline_en)+'”'+(t.keyline_zh?'<small>'+esc(t.keyline_zh)+'</small>':'')+'</div>';
-  if(t.lyrics_url)h+='<p><a href="'+esc(t.lyrics_url)+'" target="_blank" rel="noopener">原歌词（正规页面）→</a></p>';
+  if(t.full_zh)h+='<div class="fullzh"><b>完整中文翻译</b>'+(t.pd_basis?'<p class="zh">'+esc(t.pd_basis)+'</p>':'')+esc(t.full_zh)+'</div>';
+  if(t.lyrics_url)h+='<p><a href="'+esc(t.lyrics_url)+'" target="_blank" rel="noopener">读原歌词'+(t.lyrics_source?'（'+esc(t.lyrics_source)+'）':'')+' →</a></p>';
+  else if(!t.full_zh)h+='<p class="blank">原歌词链接：暂未找到可靠的原文页面，故不提供链接。</p>';
   return h+'</div>';
 }
 function albumHTML(a,open){
@@ -139,7 +147,7 @@ function albumHTML(a,open){
   if(a.cover)h+='<p class="meta">封面来源：'+esc(a.cover_source||'公开来源')+'</p>';
   if(a.source_url)h+='<p class="meta"><a href="'+esc(a.source_url)+'" target="_blank" rel="noopener">唱片资料来源 →</a></p>';
   h+='</div></div>';
-  if(a.tracks.length===0)h+='<p class="blank" style="color:#8b94b5">完整曲目单暂缺可靠来源，留空待补。</p>';
+  if(a.tracks.length===0)h+='<p class="blank" style="color:#8b94b5">这张精选辑的完整曲目单暂无可靠来源，故只列专辑信息。</p>';
   h+=a.tracks.map(trackHTML).join('');
   return h+'</div>';
 }
@@ -152,7 +160,8 @@ document.getElementById('mustList').innerHTML=D.must.map(function(s,i){
   if(s.verses_zh&&s.verses_zh.length)h+='<ol>'+s.verses_zh.map(function(v){return '<li>'+esc(v)+'</li>'}).join('')+'</ol>';
   if(s.keyline_en)h+='<div class="keyline">“'+esc(s.keyline_en)+'”'+(s.keyline_zh?'<small>'+esc(s.keyline_zh)+'</small>':'')+'</div>';
   if(s.note)h+='<p class="meta">'+esc(s.note)+'</p>';
-  if(s.lyrics_url)h+='<p><a href="'+esc(s.lyrics_url)+'" target="_blank" rel="noopener">原歌词（正规页面）→</a></p>';
+  if(s.full_zh)h+='<div class="fullzh"><b>完整中文翻译</b>'+(s.pd_basis?'<p class="zh">'+esc(s.pd_basis)+'</p>':'')+esc(s.full_zh)+'</div>';
+  if(s.lyrics_url)h+='<p><a href="'+esc(s.lyrics_url)+'" target="_blank" rel="noopener">读原歌词'+(s.lyrics_source?'（'+esc(s.lyrics_source)+'）':'')+' →</a></p>';
   return h+'</div></li>';
 }).join('');
 
