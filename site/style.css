@@ -6,6 +6,7 @@ header.hero{background:var(--pine);color:#f2ecdc;padding:64px 0 52px}
 header.hero .kicker{letter-spacing:.35em;font-size:13px;color:#b9c4ae;margin:0 0 14px}
 header.hero h1{font-size:52px;margin:0 0 10px;font-weight:700;letter-spacing:.06em;line-height:1.2}
 header.hero .sub{font-size:18px;color:#d8dfc9;margin:0 0 22px}
+header.hero .motto{font-family:"Songti SC","STSong","Noto Serif SC","SimSun",serif;font-size:27px;line-height:1.65;letter-spacing:.07em;color:#f4d98a;margin:4px 0 30px;font-weight:600}
 header.hero .lede{font-size:18px;line-height:1.95;max-width:760px;margin:0;color:#ece5d2}
 main{padding:46px 0 20px}
 h2{font-size:24px;margin:0 0 6px;color:var(--pine)}
@@ -26,4 +27,5 @@ h2{font-size:24px;margin:0 0 6px;color:var(--pine)}
 .quote{border-left:3px solid var(--arleta);padding:4px 0 4px 18px;margin:22px 0;font-size:19px;color:#4c4436}
 footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 44px;color:var(--muted);font-size:14.5px;background:var(--paper)}
 footer .wrap div{margin:5px 0}
-@media(max-width:640px){header.hero h1{font-size:38px}header.hero{padding:44px 0 38px}}
+@media(max-width:640px){header.hero h1{font-size:38px}header.hero{padding:44px 0 38px}header.hero .motto{font-size:20px;letter-spacing:.04em;margin:2px 0 24px}}
+@media(prefers-color-scheme:dark){header.hero .motto{color:#f7e3a1}}
