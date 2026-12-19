@@ -53,7 +53,7 @@ all_text = "\n".join(f.read_text(encoding="utf-8") for f in pages)
 for bad in ("十大", "样板批", "打开就能看", "预先做好", "占位", "TODO", "lorem"):
     if bad in all_text:
         errors.append(f"公开文案含禁用词：{bad}")
-for need in ("生命的歌者", "站长：柏拉那 · 共创AI伙伴：木木",
+for need in ("生命的歌者", "站长：Bolana · 共创AI伙伴：木木",
              "18208136@qq.com", "dazhuang025@gmail.com", "微信号：sardus",
              "41 张专辑", "543 首", "12 张专辑", "239 首", "19 张个人专辑"):
     if need not in all_text:

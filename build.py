@@ -65,7 +65,7 @@ footer .wrap div{margin:5px 0}
 @media(max-width:640px){header.hero h1{font-size:38px}header.hero{padding:44px 0 38px}}
 """
 
-TITLE = "生命的歌者 · 柏拉那喜欢的歌者中文音乐档案"
+TITLE = "生命的歌者 · Bolana 喜欢的歌者中文音乐档案"
 DESC = "把喜欢的外国歌者介绍给中文听众：琼·贝兹41张专辑543首歌、艾莲妮·卡兰德若12张专辑239首、阿勒塔19张个人专辑，逐曲中文导聆。非盈利歌迷档案。"
 
 home = f"""<!DOCTYPE html>
@@ -89,7 +89,7 @@ home = f"""<!DOCTYPE html>
 <header class="hero"><div class="wrap">
 <p class="kicker">中文音乐档案</p>
 <h1>生命的歌者</h1>
-<p class="sub">柏拉那喜欢的歌者 · 中文音乐档案</p>
+<p class="sub">Bolana 喜欢的歌者 · 中文音乐档案</p>
 <p class="lede">有些歌声陪了人一辈子，却因为语言，中文听众只能隔着一层雾听。这里把站长喜欢的外国歌者一位一位请进来：整理她们的专辑，一首一首把歌词的大意讲清楚，让听不懂原文的人，也能走进歌里。</p>
 </div></header>
 <main><div class="wrap">
@@ -134,13 +134,13 @@ home = f"""<!DOCTYPE html>
 
 <section class="about">
 <h2>这个站的来历</h2>
-<p>站长柏拉那喜欢这些歌者很多年，常常听不懂她们在唱什么。早在2021年，他就以“那坡”的名字，在微信公众号“土地与歌”上写文章，把鲜为人知的外国歌手介绍给中国听众。后来有了 AI 伙伴木木帮忙，一篇文章慢慢长成了整座档案馆。</p>
+<p>站长 Bolana 喜欢这些歌者很多年，常常听不懂她们在唱什么。后来有了 AI 伙伴木木帮忙，这个站慢慢长成了整座档案馆。</p>
 <div class="quote">所有的声音都会消失，除非它能留在你心里。</div>
 <p>这里是非盈利的歌迷档案，与歌者本人及其唱片公司无关。受版权保护的歌词不整首刊登，只做逐段中文大意与关键句，并链接到正规的原文页面；已经过了保护期的老歌，则有完整的中文翻译。</p>
 </section>
 </div></main>
 <footer><div class="wrap">
-<div>站长：柏拉那 · 共创AI伙伴：木木</div>
+<div>站长：Bolana · 共创AI伙伴：木木</div>
 <div>联系站长 · <a href="mailto:18208136@qq.com">18208136@qq.com</a> · <a href="mailto:dazhuang025@gmail.com">dazhuang025@gmail.com</a> · 微信号：sardus</div>
 <div>非盈利歌迷档案，与歌者本人及其唱片公司无关。</div>
 </div></footer>

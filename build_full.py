@@ -65,7 +65,7 @@ css = css.replace(".card.arleta .go{color:var(--arleta)}",
     '<text x="32" y="44" font-size="34" text-anchor="middle" fill="#f2ecdc" '
     'font-family="serif">歌</text></svg>\n', encoding="utf-8")
 
-# 首页原样保留线上纪念版（柏拉那2026-12-12澄清：暂时保留，以后发话再改回第一版）
+# 首页原样保留线上纪念版（Bolana 2026-12-12澄清：暂时保留，以后发话再改回第一版）
 home = (MIRROR / "index.html").read_text(encoding="utf-8")
 home = home.replace("19 张个人专辑 · 先从《茉莉花茶》听起",
                     f"19 张个人专辑 · {total_tracks} 首歌")
@@ -92,7 +92,7 @@ with open(AR / "style.css", "a", encoding="utf-8") as fh:
 """)
 
 FOOTER = """<footer><div class="wrap">
-<div>站长：柏拉那 · 共创AI伙伴：木木</div>
+<div>站长：Bolana · 共创AI伙伴：木木</div>
 <div><a href="/">生命的歌者</a> · <a href="https://joanbaez.cc.cd">琼·贝兹歌词档案</a> · <a href="https://eleni.ccwu.cc">艾莲妮·卡兰德若中文音乐档案</a> · <a href="/don-mclean/">唐·麦克林纪念特辑</a></div>
 <div>联系站长 · <a href="mailto:18208136@qq.com">18208136@qq.com</a> · <a href="mailto:dazhuang025@gmail.com">dazhuang025@gmail.com</a> · 微信号：sardus</div>
 <div>非盈利歌迷档案，与阿勒塔本人及其唱片公司无关。受版权保护的歌词不整首刊登，只做逐段中文大意与关键句，并链接到正规的原文页面；已经过了保护期的老歌，则有完整的中文翻译。</div>
